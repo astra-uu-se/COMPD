@@ -49,4 +49,4 @@ Gindullin, R., & Rodríguez, M. A. F. (2026, March). Constraint Optimization of 
 
 
 ## License
-COMPD has an Apache 2.0 LICENSE. The COMPD team accepts no responsibility or liability for the use of COMPD or any direct or indirect damages arising out of its use.
+COMPD has a CC0 LICENSE. The COMPD team accepts no responsibility or liability for the use of COMPD or any direct or indirect damages arising out of its use.
