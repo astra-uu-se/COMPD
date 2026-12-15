@@ -2,6 +2,10 @@
 
 Note: The listed changes reference equations and sections from the article
 
+## Version 1.3.6 (Dec 15)
+- Strengthened the constraint - no material, at any concentration, can occupy the same location in different plates.
+- Added flag `no_same_material_on_same_location` to enable/disable these constraints
+
 ## Version 1.3.5 (Dec 15)
 - Added an additional constraint: the wells on different plates cannot contain the same material at the same concentration. Different concentrations of the same material are still allowed (to be strengthened later)
 
