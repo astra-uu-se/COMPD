@@ -2,6 +2,9 @@
 
 Note: The listed changes reference equations and sections from the article
 
+## Version 1.3.5 (Dec 15)
+- Added an additional constraint: the wells on different plates cannot contain the same material at the same concentration. Different concentrations of the same material are still allowed (to be strengthened later)
+
 ## Version 1.3.4 (Feb 6)
 - Fix a critical bug for the previous change: the randomized permutation of controls an concentratios often produced repeated results.
 - Moved model parameters up, so the user has easier time accessign them. Added proper explanations and two new flags:
